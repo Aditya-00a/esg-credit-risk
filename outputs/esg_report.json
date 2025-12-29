@@ -1,0 +1,59 @@
+{
+  "generated_at": "2025-12-29T10:32:36.118042",
+  "companies": [
+    {
+      "name": "GreenTech Solutions",
+      "ticker": "GTS",
+      "industry": "Technology",
+      "esg_score": {
+        "overall": 83.05730585852193,
+        "environmental": 94.85507246376811,
+        "social": 82.06164383561642,
+        "governance": 75.76822916666667,
+        "rating": "AA"
+      },
+      "credit_impact": {
+        "base_rating": "A",
+        "adjusted_rating": "A+",
+        "rating_change": 1,
+        "spread_impact_bps": -69.95264030548937
+      }
+    },
+    {
+      "name": "MidWest Manufacturing",
+      "ticker": "MWM",
+      "industry": "Industrials",
+      "esg_score": {
+        "overall": 50.521831261167364,
+        "environmental": 55.06728778467909,
+        "social": 46.57990867579909,
+        "governance": 49.817708333333336,
+        "rating": "BB"
+      },
+      "credit_impact": {
+        "base_rating": "BBB",
+        "adjusted_rating": "BBB-",
+        "rating_change": -1,
+        "spread_impact_bps": -2.2161803989761504
+      }
+    },
+    {
+      "name": "Legacy Oil & Gas",
+      "ticker": "LOG",
+      "industry": "Energy",
+      "esg_score": {
+        "overall": 24.055532082073174,
+        "environmental": 11.147186147186146,
+        "social": 46.05870841487279,
+        "governance": 27.86904761904762,
+        "rating": "CCC"
+      },
+      "credit_impact": {
+        "base_rating": "BBB-",
+        "adjusted_rating": "BB-",
+        "rating_change": -3,
+        "spread_impact_bps": 48.54456354148136
+      }
+    }
+  ]
+}
